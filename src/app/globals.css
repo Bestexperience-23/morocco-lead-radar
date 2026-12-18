@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --surface-canvas: #f6f5f1;
+  --surface-card: #ffffff;
+  --surface-muted: #eeece5;
+  --border-hairline: #e4e2da;
+  --text-primary: #161816;
+  --text-secondary: #585b56;
+  --accent-emerald: #0f5132;
+  --accent-emerald-hover: #0a3b24;
+}
+
+html,
+body {
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

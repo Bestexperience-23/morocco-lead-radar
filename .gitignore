@@ -1,0 +1,24 @@
+# Dependencies & build
+node_modules/
+.next/
+out/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local databases & exports
+data/
+exports/
+*.db
+*.db-shm
+*.db-wal
+
+# Environment secrets
+.env
+.env.local
+.env*.local
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
